@@ -6,7 +6,6 @@
 */
 
 #include <stdarg.h>
-#include <stdio.h>
 
 void mul_div_long(int a, int b, int *mul, int *div)
 {
