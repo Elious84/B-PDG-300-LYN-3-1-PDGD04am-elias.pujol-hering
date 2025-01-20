@@ -42,6 +42,7 @@ static void test_long(void)
     printf("%d * %d = %d \n ", a, b, mul);
     printf("%d / %d = %d \n ", a, b, div);
 }
+
 static void test_short(void)
 {
     int a = 12;
