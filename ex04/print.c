@@ -17,9 +17,9 @@ void print_normal(const char *str)
 
 void print_reverse(const char *str)
 {
-    size_t len = strlen(str);
+    int len = strlen(str);
 
-    for (size_t i = len; i > 0; i--) {
+    for (int i = len; i > 0; i--) {
         putchar(str[i - 1]);
     }
     putchar('\n');
