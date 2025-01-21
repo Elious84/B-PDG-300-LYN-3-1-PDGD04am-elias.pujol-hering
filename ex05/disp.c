@@ -11,7 +11,7 @@
 void disp_int_array(const int *array, size_t nmemb)
 {
     for (int i = 0; i < nmemb; i++) {
-        printf("%d", array[i]);
+        printf("%d\n", array[i]);
     }
 }
 
